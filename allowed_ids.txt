@@ -1,0 +1,4 @@
+
+# Put one allowed unique ID per line. If file is empty, the server will accept any ID (useful for testing).
+# Example:
+# ABC1234
